@@ -16,26 +16,24 @@ apiVersion: kustomize.config.k8s.io/v1alpha1
 kind: Component
 images:
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/adservice
-  newName: CONTAINER_IMAGES_REGISTRY/adservice
+  newName: ghcr.io/yash-bodhe/adservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/cartservice
-  newName: CONTAINER_IMAGES_REGISTRY/cartservice
+  newName: ghcr.io/yash-bodhe/cartservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/checkoutservice
-  newName: CONTAINER_IMAGES_REGISTRY/checkoutservice
+  newName: ghcr.io/yash-bodhe/checkoutservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/currencyservice
-  newName: CONTAINER_IMAGES_REGISTRY/currencyservice
+  newName: ghcr.io/yash-bodhe/currencyservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice
-  newName: CONTAINER_IMAGES_REGISTRY/emailservice
+  newName: ghcr.io/yash-bodhe/emailservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/frontend
-  newName: CONTAINER_IMAGES_REGISTRY/frontend
+  newName: ghcr.io/yash-bodhe/frontend
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/loadgenerator
-  newName: CONTAINER_IMAGES_REGISTRY/loadgenerator
+  newName: ghcr.io/yash-bodhe/loadgenerator
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
-  newName: CONTAINER_IMAGES_REGISTRY/paymentservice
+  newName: ghcr.io/yash-bodhe/paymentservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice
-  newName: CONTAINER_IMAGES_REGISTRY/productcatalogservice
+  newName: ghcr.io/yash-bodhe/productcatalogservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/recommendationservice
-  newName: CONTAINER_IMAGES_REGISTRY/recommendationservice
+  newName: ghcr.io/yash-bodhe/recommendationservice
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/shippingservice
-  newName: CONTAINER_IMAGES_REGISTRY/shippingservice
-- name: redis
-  newName: CONTAINER_IMAGES_REGISTRY/redis
+  newName: ghcr.io/yash-bodhe/shippingservice
